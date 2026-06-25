@@ -1,0 +1,195 @@
+CSS
+/* REGLAS GENERALES (Reseteo de márgenes y fuentes) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121214;
+    color: #e0e0e0; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ENCABEZADO Y NAVEGACIÓN */
+header {
+    background-color: #1a1a24;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #ff0055; /* Línea decorativa neón */
+}
+
+header h1 {
+    color: #ff0055;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
+nav a:hover, nav a.activo {
+    color: #00ff88; /* Verde neón al pasar el mouse */
+}
+
+/* CONTENEDORES */
+.contenedor {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.contenedor-documento {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #1e1e24;
+    border-radius: 8px;
+    flex: 1;
+}
+
+/* SECCIÓN BIENVENIDA (INDEX) */
+.bienvenida {
+    text-align: center;
+    background-color: #1e1e24;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.bienvenida h2 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+/* BOTONES */
+button, .btn-jugar {
+    background-color: #ff0055;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn-jugar:hover {
+    background-color: #00ff88;
+    color: #121214;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.4); /* Efecto de brillo gamer */
+}
+
+/* GRID DE JUEGOS (TARJETAS) */
+.grid-juegos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tarjeta-juego {
+    background-color: #1e1e24;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto sutil al pasar el mouse sobre la tarjeta de un juego */
+.tarjeta-juego:hover {
+    transform: translateY(-5px);
+    border-color: #ff0055;
+}
+
+.tarjeta-juego h3 {
+    color: #00ff88;
+    margin-bottom: 10px;
+}
+
+/* GAMEPLAYS (ZONA DE VIDEO) */
+.gameplay {
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.video-placeholder {
+    background-color: #000000;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px dashed #ff0055;
+}
+
+/* DOCUMENTACIÓN (PROCESO) */
+.doc-seccion {
+    margin: 25px 0;
+}
+
+.doc-seccion h3 {
+    color: #ff0055;
+    margin-bottom: 8px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #333;
+    margin: 20px 0;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #1a1a24;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #666;
+    margin-top: auto;
+}
+
+/* IFRAMES RESPONSIVOS (Para trailers o gameplays de YouTube) */
+.contenedor-iframe {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Mantiene la proporción de aspecto gamer perfecta */
+    overflow: hidden;
+    margin-top: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    background: #000000;
+    border: 1px solid #333;
+}
+
+.contenedor-iframe iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}

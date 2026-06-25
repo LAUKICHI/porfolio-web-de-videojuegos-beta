@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación de Desarrollo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>desarrollo</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="juegos.html">Mis Juegos</a></li>
+                <li><a href="proceso.html" class="activo">¿Cómo se hizo?</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor-documento">
+        <h2>Bitácora de Desarrollo: Desde Cero</h2>
+        <p class="introduccion">A continuación, se detalla el proceso de diseño, lógica y herramientas utilizadas para la creación de cada uno de los tres videojuegos.</p>
+        
+        <hr>
+
+        <!-- SECCIÓN 1: SCRATCH -->
+        <section class="doc-seccion">
+            <h3>1. Desarrollo en Scratch</h3>
+            <p><strong>Fase de diseño:</strong> Se inició con la creación de los sprites (personajes) y fondos dentro del editor de Scratch.</p>
+            <p><strong>Lógica:</strong> Se utilizaron bloques de eventos (<em>al presionar bandera verde</em>) y bucles infinitos (<em>por siempre</em>) para detectar las colisiones entre el jugador y los enemigos.</p>
+            
+            <!-- Botón para abrir Scratch -->
+            <a href="https://docs.google.com/document/d/1D7wbBEJ9__pKI6D8UaKiokf4C6g55dB3t3cpJGR7BNU/edit?usp=sharing" target="_blank" class="btn-jugar" style="font-size: 16px; background-color: #34a853; padding: 12px 25px;">
+                
+                🎮 Ver Proyecto en Scratch
+            </a>
+        </section>
+
+        <hr>
+
+        <!-- SECCIÓN 2: RPG MAKER MV -->
+        <section class="doc-seccion">
+            <h3>2. Desarrollo en RPG Maker MV</h3>
+            <p><strong>Base de Datos:</strong> Se configuraron los héroes, las curvas de nivel, las habilidades y los objetos curativos.</p>
+            <p><strong>Mapeado e Interruptores:</strong> Se diseñaron los pueblos utilizando los <i>tilesets</i> del programa. La historia avanza mediante "Eventos" que se activan y desactivan usando interruptores locales.</p>
+            
+            <!-- Botón para el informe de RPG Maker -->
+            <a href="https://docs.google.com/document/d/1605mOWUkuHGIKq8HzAN3OjxmIelcht5IDbRPXfTKfR0/edit?usp=sharing" target="_blank" class="btn-jugar" style="margin-top: 15px; font-size: 14px; background-color: #34a853;">
+                📄 Leer Informe Completo (Salvar la vida del rey)
+            </a>
+        </section>
+
+        <hr>
+
+        <!-- SECCIÓN 3: UNITY -->
+        <section class="doc-seccion">
+            <h3>3. Desarrollo en Unity</h3>
+            <p><strong>Entorno:</strong> Se configuró la escena en base a un Rigidbody para las físicas y un Collider para evitar que el personaje atraviese el suelo.</p>
+            <p><strong>Código C#:</strong> Se programó el movimiento a través de los ejes de entrada (`Input.GetAxis`) y la lógica de reinicio de nivel cuando el jugador cae al vacío.</p>
+            
+            <!-- Botón para el informe unificado/Unity -->
+            <a href="https://docs.google.com/document/d/1D7wbBEJ9__pKI6D8UaKiokf4C6g55dB3t3cpJGR7BNU/edit?usp=sharing" target="_blank" class="btn-jugar" style="margin-top: 15px; font-size: 14px; background-color: #34a853;">
+                📄 Leer Informe Completo (Proyecto Tristan Black / Unity)
+            </a>
+        </section>
+        
+        <hr>
+        
+        <div style="text-align: center;">
+            <button id="btnModo">Cambiar color de lectura</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Creado con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script>
+        const btnModo = document.getElementById('btnModo');
+        let modoOscuro = false;
+
+        btnModo.addEventListener('click', function() {
+            const contenedor = document.querySelector('.contenedor-documento');
+            if(!modoOscuro) {
+                contenedor.style.backgroundColor = "#2a2a2a";
+                contenedor.style.color = "#ffffff";
+                btnModo.textContent = "Modo Claro";
+                modoOscuro = true;
+            } else {
+                contenedor.style.backgroundColor = "#1e1e24";
+                contenedor.style.color = "#e0e0e0";
+                btnModo.textContent = "Cambiar color de lectura";
+                modoOscuro = false;
+            }
+        });
+    </script>
+</body>
+</html>

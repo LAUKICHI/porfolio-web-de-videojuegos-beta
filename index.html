@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portal de Videojuegos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>juegos beta</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="juegos.html">Mis Juegos</a></li>
+                <li><a href="proceso.html">¿Cómo se hizo?</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="bienvenida">
+            <h2>Hola soy lautaro barbosa y este es mi Porfolio de Videojuegos</h2>
+            <p>Explora los proyectos que he desarrollado en diferentes motores como Scratch, RPG Maker MV y Unity. ¡Haz clic en los menús para jugar o ver el proceso de desarrollo!</p>
+            
+            <button id="btnSaludo">¡Saludar al jugador!</button>
+            <p id="mensajeSaludo"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Creado con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script>
+        // Buscamos el botón y el párrafo por su ID
+        const boton = document.getElementById('btnSaludo');
+        const mensaje = document.getElementById('mensajeSaludo');
+
+        // Escuchamos el evento de hacer clic en el botón
+        boton.addEventListener('click', function() {
+            // Cambiamos el texto del párrafo dinámicamente
+            mensaje.textContent = "¡Gracias por visitar mi página! Prepárate para jugar.";
+            mensaje.style.color = "#00ff88"; // Cambia el color del texto a verde brillante
+        });
+    </script>
+</body>
+</html>

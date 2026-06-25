@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Videojuegos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>jugar y ver como se juega</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="juegos.html" class="activo">Mis Juegos</a></li>
+                <li><a href="proceso.html">¿Cómo se hizo?</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <h2>Catálogo de Juegos</h2>
+        
+        <div class="grid-juegos">
+            <article class="tarjeta-juego">
+                <h3>Proyecto Scratch</h3>
+                <p>Un divertido juego arcade diseñado mediante programación por bloques.</p>
+                <iframe src="https://scratch.mit.edu/projects/1335005487/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+                
+                <div class="gameplay">
+                    <h4>Gameplay</h4>
+                    <!-- Reemplazamos el reproductor roto por un botón directo a YouTube -->
+    <a href="https://youtu.be/zs12G6D47go" class="btn-jugar" target="_blank">
+        Ver Gameplay en YouTube
+    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta-juego">
+                <h3>Aventura RPG Maker MV</h3>
+                <p>Un videojuego de rol clásico con exploración de mazmorras y combates por turnos.</p>
+               
+            <a href="https://docs.google.com/uc?export=download&id=113idJncIipDhkuh0l6ux3nsAZLn3zfIQ&confirm=t" class="btn-jugar">
+    Descargar Juego
+                </a>
+                
+                <div class="gameplay">
+                    <a href=https://youtu.be/mnfHFS33kOI class="btn-jugar" target="_blank">
+        Ver Gameplay en YouTube
+    </a>
+                </div>
+            </article>
+
+            <article class="tarjeta-juego">
+                <h3>Desarrollo en Unity</h3>
+                <p>Un entorno interactivo en 3D/2D con físicas avanzadas y mecánicas fluidas.</p>
+                
+               <a href="https://www.mediafire.com/file/x7hv1ag57cllcks/Correr_o_Morir_%2528juego_terminado%2529.v2.rar/file" class="btn-jugar" target="_blank">
+        Descargar Juego
+    </a>
+                
+                <div class="gameplay">
+                    <a href=https://youtu.be/_QxYVyZHTuQ class="btn-jugar" target="_blank">
+        Ver Gameplay en YouTube
+    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Creado con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script>
+        // Función que muestra una alerta personalizada cuando el juego no tiene link directo todavía
+        function alertaJuego(nombreJuego) {
+            alert("¡Cargando el juego creado en " + nombreJuego + "! Prepara tus controles.");
+        }
+    </script>
+</body>
+</html>
